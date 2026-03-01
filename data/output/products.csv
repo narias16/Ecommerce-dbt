@@ -1,0 +1,151 @@
+product_id,sku,product_name,category,cost_usd,price_usd,is_active,launched_at
+f92c3739-e239-44f9-8c19-56e865249e70,SKU-0001,Luxe Toner,Beauty,56.04,132.95,True,2022-02-04
+7c952f0d-9dea-42eb-b4c6-68bedecabb94,SKU-0002,Pro Toner,Beauty,24.76,74.0,True,2022-09-18
+9c60c1bc-4dc6-4bc7-ac64-50d4c9fe094b,SKU-0003,Limited Tray,Home & Living,14.37,34.69,True,2022-09-02
+9b407e31-f7fe-4d77-bf62-46607b3499c1,SKU-0004,Premium Watch,Accessories,48.27,119.76,True,2022-08-13
+a4306c30-7102-4dc5-84f0-b8b94bedd947,SKU-0005,Signature Jacket,Apparel,44.19,90.44,True,2022-07-26
+9f1713cd-5175-4d7f-a3e4-3c720c6ad9ca,SKU-0006,Classic Sandal,Footwear,64.65,168.94,True,2022-12-11
+910d5c93-d253-49dd-9606-6f29b610f7b7,SKU-0007,Luxe Serum,Beauty,66.1,232.48,True,2022-01-18
+03614b69-27d4-401a-a8fc-8b0208c3e94c,SKU-0008,Classic Throw,Home & Living,39.47,119.88,True,2022-05-04
+ed0f02bc-2151-4495-8e31-97125c93c553,SKU-0009,Limited Candle,Home & Living,16.25,36.54,True,2022-02-25
+750cf6c3-9d98-4f63-9dd0-ae78a53d8ad4,SKU-0010,Limited Sneaker,Footwear,19.1,83.67,True,2022-01-23
+8891c20d-6404-4e86-9388-7b3fdbb88037,SKU-0011,Everyday Moisturizer,Beauty,9.96,21.38,True,2022-05-05
+08361a36-4bc9-42f8-bc64-d15ec5c007a3,SKU-0012,Pro Sandal,Footwear,26.57,115.68,True,2022-01-21
+30a3a935-878d-418a-b93a-bf54d3c7b280,SKU-0013,Signature Runner,Footwear,50.19,162.24,True,2022-05-30
+598ddee5-211f-4d4d-b977-2ec94f33f744,SKU-0014,Limited Tee,Apparel,30.92,104.6,True,2022-01-12
+31f2ecdc-3cb9-466a-b3ed-c3507febb893,SKU-0015,Signature Candle,Home & Living,27.38,120.71,True,2022-04-06
+a4ba6e3d-7651-4f04-9d2a-580286d14fde,SKU-0016,Essential Cleanser,Beauty,48.91,152.35,True,2022-07-14
+9bb4c83a-b078-436d-bdeb-23c5bc454ef6,SKU-0017,Essential Sandal,Footwear,46.91,113.54,True,2022-06-14
+f4f40b0b-34ee-42f7-8cf1-9f2c84c79c5a,SKU-0018,Luxe Serum,Beauty,8.07,25.51,True,2022-04-23
+307fed84-d9de-42f3-900f-f36ac9ca706b,SKU-0019,Classic Sneaker,Footwear,75.21,241.08,True,2022-11-23
+5db07d6a-588c-4f1a-b5ce-7e663c4b3666,SKU-0020,Everyday Tray,Home & Living,23.32,95.65,True,2022-03-04
+6b2fbf44-fd60-400a-a9c1-ecd2772834f0,SKU-0021,Premium Cleanser,Beauty,14.46,54.17,True,2022-10-09
+c3c8a69b-dd8e-4f0a-acfa-b6d083682ec2,SKU-0022,Limited Toner,Beauty,23.18,75.61,True,2022-12-10
+13876071-aa59-4675-80ca-d67a9f35cac0,SKU-0023,Limited Watch,Accessories,40.6,106.16,False,2022-05-13
+8a7aebbe-62eb-4d89-815a-18205899dd35,SKU-0024,Luxe Runner,Footwear,31.65,135.62,True,2022-12-25
+9e9b2fd4-758c-4e8b-8377-92c0f792fcc4,SKU-0025,Luxe Tee,Apparel,72.9,268.4,True,2022-12-14
+9616024a-8305-4ed3-a357-886810b64931,SKU-0026,Pro Frame,Home & Living,13.84,58.01,True,2022-07-29
+1fc81be0-b43f-4bb2-953b-189c3cc9c14d,SKU-0027,Luxe Tank,Apparel,16.89,74.82,True,2022-08-22
+7faa062a-3bfc-4a56-ab53-09835f364d1b,SKU-0028,Pro Bag,Accessories,68.42,275.71,False,2022-02-18
+d08efad1-fc2f-47d9-ac50-168c3edd8ff1,SKU-0029,Everyday Mug,Home & Living,40.01,102.18,True,2022-04-20
+68db2d82-27fc-4a36-b6dc-66049ed1b57d,SKU-0030,Signature Cap,Accessories,66.77,237.91,True,2022-03-27
+cda2d1d7-aad9-41ac-89f2-cae1b00a590a,SKU-0031,Luxe Sandal,Footwear,10.65,34.42,True,2022-08-24
+188c1f71-ca16-4ba9-8c3a-8b69cdea3807,SKU-0032,Classic Boot,Footwear,78.87,283.62,True,2022-04-18
+4b25c910-dff1-4f1d-8c5c-30e17c771715,SKU-0033,Luxe Moisturizer,Beauty,47.73,174.2,True,2022-09-23
+c658da44-c8fa-448d-a08b-153cc1f45cf1,SKU-0034,Essential Serum,Beauty,50.35,194.6,True,2022-12-29
+88e073d3-ef21-47e9-b136-b8e6d7ee930b,SKU-0035,Signature Balm,Beauty,60.48,162.44,True,2022-01-09
+88147dc3-6844-4267-a7bc-9659f8d67b73,SKU-0036,Limited Mist,Beauty,48.33,151.51,False,2022-09-06
+dfbb98a3-41ad-4e69-a6e1-c42c46032f04,SKU-0037,Everyday Jacket,Apparel,68.79,207.55,True,2022-07-21
+06152de8-fa84-4083-92fa-f79874136e65,SKU-0038,Luxe Throw,Home & Living,45.24,95.4,True,2022-01-19
+0a6f857a-e2d0-4164-ae5f-a4b07722046f,SKU-0039,Pro Scarf,Accessories,40.32,81.16,True,2022-02-01
+b0bb8070-2ad4-4c03-8bd0-b505b8b86885,SKU-0040,Classic Mist,Beauty,24.25,90.3,False,2022-12-23
+39974079-839b-43ae-bb50-472b6b29b826,SKU-0041,Signature Boot,Footwear,31.7,68.38,True,2022-01-11
+253fcc02-9445-4158-8cad-c44ffc6680e3,SKU-0042,Pro Candle,Home & Living,50.66,180.64,True,2022-04-08
+f455f6e6-62ee-4975-9227-c2ddec0868dc,SKU-0043,Premium Loafer,Footwear,25.16,71.76,True,2022-05-10
+c21f3fc9-72ff-4c4a-86da-79091492ca7e,SKU-0044,Signature Serum,Beauty,63.85,226.6,True,2022-08-31
+ccf858a0-016b-48f9-9baf-a123286e7333,SKU-0045,Premium Candle,Home & Living,78.17,335.49,True,2022-12-12
+a9523c26-c807-4e22-8f0f-d056e81f6b23,SKU-0046,Essential Tee,Apparel,74.18,230.31,True,2022-09-01
+9f40d5e1-92a0-4ad3-9d17-ca206a5bcf4c,SKU-0047,Premium Candle,Home & Living,56.78,192.95,True,2022-05-29
+a2f970c7-d32c-48b3-9fd8-b639621bec5b,SKU-0048,Premium Frame,Home & Living,62.14,160.49,True,2022-09-14
+7bd60885-0a2b-4d64-9869-e89a259fb969,SKU-0049,Classic Toner,Beauty,35.64,142.13,True,2022-08-29
+ed202f57-81cf-4b83-9169-4c4cbd3a7fbc,SKU-0050,Everyday Tank,Apparel,75.51,298.82,True,2022-05-08
+b4bb6197-3ca4-491f-9ef6-1ecf6e938c10,SKU-0051,Signature Serum,Beauty,15.39,53.68,True,2022-11-03
+39fa04ef-6d43-4c28-a5d0-3ee7e0d9aaee,SKU-0052,Essential Slide,Footwear,44.64,128.94,True,2022-08-30
+cfa617c6-997f-4434-ac0e-afd1866da6ce,SKU-0053,Essential Mug,Home & Living,17.91,37.79,True,2022-08-16
+e44f1d46-94e8-4dcb-aad3-3fb34c6b0589,SKU-0054,Everyday Throw,Home & Living,50.02,167.71,True,2022-07-02
+e1cd9cc3-0d83-4477-bd4c-d8c43b94eff9,SKU-0055,Everyday Belt,Accessories,34.56,69.82,True,2022-09-21
+b5a5ce4b-73c7-4309-b9ee-35c3b32189e3,SKU-0056,Classic Boot,Footwear,44.51,181.95,True,2022-06-13
+fdd08bcf-ea79-4da7-bd0f-06638c857cf6,SKU-0057,Signature Bag,Accessories,54.12,135.47,True,2022-03-15
+4e52b1f4-f5a5-4402-bada-a4eafef7a095,SKU-0058,Luxe Frame,Home & Living,57.85,238.92,True,2022-05-11
+a9d355e0-c1e3-4073-9192-2fc68c28bd6c,SKU-0059,Limited Toner,Beauty,31.66,71.62,True,2022-12-20
+89982e80-df04-483f-a764-f5858925ff36,SKU-0060,Luxe Hoodie,Apparel,74.24,267.04,True,2022-07-01
+bd46ab7f-77fe-45be-bd56-9e3e1f8af450,SKU-0061,Signature Moisturizer,Beauty,42.61,167.07,True,2022-11-10
+38d18d24-06d8-45b0-8505-cc3a2b9c3654,SKU-0062,Signature Pillow,Home & Living,21.27,95.18,True,2022-01-29
+4fc8a75f-6062-4004-898b-f530873ceed2,SKU-0063,Classic Scarf,Accessories,16.29,44.41,True,2022-08-16
+c340201a-6e94-42b9-a2d8-c6e18f39e0e5,SKU-0064,Classic Cap,Accessories,22.34,60.55,True,2022-04-12
+a8a7a582-12c6-4a32-ab19-286e6d4a0d57,SKU-0065,Everyday Runner,Footwear,25.71,64.02,True,2022-04-12
+1494d8bd-e472-4447-82ec-ce1d956e6fef,SKU-0066,Classic Tank,Apparel,17.88,65.03,True,2022-05-12
+a3a1bd70-6b9c-4347-a8a0-ee4e832918cf,SKU-0067,Limited Loafer,Footwear,25.29,101.76,True,2022-07-24
+a19c949a-a66a-472e-acc5-2e6189018785,SKU-0068,Pro Mist,Beauty,12.71,30.01,False,2022-11-05
+b1569e9d-f8a4-4e62-82d2-14b59b0ae40e,SKU-0069,Signature Runner,Footwear,35.23,103.42,True,2022-09-05
+e0437a9e-11f0-4cb9-9c22-bb31c3aa23f2,SKU-0070,Classic Runner,Footwear,50.29,208.0,True,2022-02-27
+ca31c7b3-b3c7-464e-8009-9fd094990028,SKU-0071,Signature Cap,Accessories,53.32,143.97,True,2022-07-17
+556515c0-0075-41c1-966c-290717d1b3e5,SKU-0072,Luxe Moisturizer,Beauty,60.37,239.17,True,2022-08-27
+f871ea24-9de2-42a4-91a8-14343b875517,SKU-0073,Essential Sweater,Apparel,35.94,151.17,True,2022-05-26
+a6f020ac-c98a-424f-905b-39fe6f88a304,SKU-0074,Luxe Mug,Home & Living,31.17,91.47,True,2022-10-05
+98ef2217-d189-4203-a1ce-223fa064aef8,SKU-0075,Luxe Throw,Home & Living,49.85,179.22,True,2022-09-10
+51ad0070-0ad1-434a-a402-a78c3763fe30,SKU-0076,Signature Hoodie,Apparel,72.43,226.72,True,2022-03-26
+eb6d6dd0-3b27-44a7-91c9-5856b6a0ebd8,SKU-0077,Pro Wallet,Accessories,49.14,213.21,True,2022-08-02
+105b387d-9af4-416b-9c71-30de724303cd,SKU-0078,Essential Tee,Apparel,29.24,96.41,True,2022-01-16
+6c897643-3fa0-43de-b195-2ff9832a59bf,SKU-0079,Everyday Pillow,Home & Living,40.48,124.73,True,2022-07-13
+39290b15-792c-4d60-a335-b61f9c9e1f2f,SKU-0080,Limited Wallet,Accessories,9.78,30.36,True,2022-01-30
+88ceb8bd-b1cb-44d5-9543-8b6b0c35f0e8,SKU-0081,Premium Belt,Accessories,68.67,225.37,True,2022-11-02
+039686bb-dc49-4e10-b811-5b56d52de85c,SKU-0082,Signature Cap,Accessories,16.54,47.98,True,2022-05-10
+78d6a7fa-00de-45cb-a1c4-54c74efe5384,SKU-0083,Everyday Sandal,Footwear,29.8,120.36,True,2022-04-17
+7e9d8eb3-bfed-44a0-84f4-ebdb8c5e8ab1,SKU-0084,Essential Slide,Footwear,61.27,262.29,True,2022-04-27
+69ffdb02-8eed-4b04-a13d-9296592cc2c6,SKU-0085,Everyday Wallet,Accessories,76.1,308.56,True,2022-01-05
+65aeacea-c59c-408b-a950-8785d1ef6c5b,SKU-0086,Essential Pillow,Home & Living,24.39,92.89,True,2022-04-01
+e4b9bf67-b702-4c95-8f6b-b5de66870a05,SKU-0087,Luxe Mist,Beauty,66.64,190.03,True,2022-11-25
+bd02ff7e-8517-44af-8f8f-b062c332701f,SKU-0088,Pro Slide,Footwear,38.07,117.89,True,2022-01-12
+5fc68f69-7311-4b5f-a99e-8cd7bbe4470c,SKU-0089,Essential Scarf,Accessories,70.91,195.99,True,2022-07-14
+bea9a224-2bde-4ae3-8713-2779490cf988,SKU-0090,Everyday Bag,Accessories,38.18,141.82,True,2022-10-30
+ff13502c-c877-46bd-93c6-385a90c37529,SKU-0091,Limited Cleanser,Beauty,50.26,171.84,True,2022-02-24
+5fb1fa6b-ce87-4838-bbf9-9857df151389,SKU-0092,Everyday Runner,Footwear,53.35,187.13,True,2022-12-03
+929c0d52-0a12-4789-8a96-51f53f9a773e,SKU-0093,Pro Mug,Home & Living,76.31,164.77,True,2022-07-04
+d2d89648-3ff1-4e08-83b3-cde5cbb3d45d,SKU-0094,Everyday Sweater,Apparel,77.26,277.94,True,2022-03-08
+89554cd8-27db-4ffb-aa76-1e8c57074dff,SKU-0095,Essential Tee,Apparel,67.51,236.85,True,2022-03-19
+439edb33-7e1d-4b09-95fa-34971ee3d544,SKU-0096,Pro Jogger,Apparel,22.82,62.25,True,2022-06-26
+3f371fcf-7a03-42aa-87e0-b697c3a492a2,SKU-0097,Everyday Sweater,Apparel,8.8,24.79,False,2022-06-01
+52a54f7a-c22e-42e5-b05c-14d2df4705e2,SKU-0098,Premium Boot,Footwear,46.62,148.98,True,2022-12-17
+bb1ca64d-d1cb-4ae5-934e-66ee77f3c248,SKU-0099,Essential Boot,Footwear,30.3,122.56,True,2022-03-03
+92c02032-34d8-44c0-9fd4-6b64ce2ff302,SKU-0100,Limited Balm,Beauty,22.61,85.74,True,2022-03-20
+257281a0-6b48-4479-808e-994223599682,SKU-0101,Essential Jacket,Apparel,12.61,37.81,True,2022-07-24
+0f5ccf46-2ef4-435a-9782-0fdf9536d74e,SKU-0102,Luxe Wallet,Accessories,41.31,86.66,True,2022-09-08
+56bc8c44-d513-4e04-a71e-205001858765,SKU-0103,Everyday Tray,Home & Living,68.67,273.37,True,2022-11-16
+23e95cf8-b34b-48d6-abfa-98e68272a75b,SKU-0104,Pro Boot,Footwear,20.93,74.18,True,2022-05-30
+4032f867-adef-48e6-8605-5b629ec51961,SKU-0105,Premium Loafer,Footwear,58.3,122.96,True,2022-03-03
+ec65d2fe-5844-4f66-9d84-cd17b7e9ddf0,SKU-0106,Limited Watch,Accessories,73.97,277.03,True,2022-03-26
+10555ee7-4b13-4184-9552-023fff1c58a1,SKU-0107,Pro Frame,Home & Living,16.73,48.88,True,2022-07-15
+180191a8-1eb6-437f-ad88-bd65243bdf9e,SKU-0108,Pro Wallet,Accessories,19.87,50.04,True,2022-01-11
+b6f334ee-796d-4c46-a3d6-1ec8cddf4377,SKU-0109,Luxe Jacket,Apparel,32.74,98.17,True,2022-01-15
+2c73280e-ba64-48aa-844b-ac7e5d7d2efc,SKU-0110,Limited Tee,Apparel,59.06,138.27,True,2022-06-30
+3df6ad1b-6647-4d20-b051-c6d7366a659b,SKU-0111,Luxe Candle,Home & Living,13.94,50.78,True,2022-06-19
+957508bd-a47f-4d60-be8a-e2a06f7c6f79,SKU-0112,Luxe Sandal,Footwear,68.59,166.43,True,2022-02-09
+13d4d6e0-58c5-45d4-8ca6-89024eb17044,SKU-0113,Limited Sneaker,Footwear,46.5,138.44,True,2022-10-24
+f2f2c873-b1bc-4c03-81fd-7a1b67b3cea2,SKU-0114,Limited Hoodie,Apparel,39.73,97.13,True,2022-12-13
+7a42547b-344e-4d50-b038-0372dfc45cc9,SKU-0115,Signature Toner,Beauty,58.17,237.99,True,2022-09-06
+a7fddc87-cdf6-405c-9484-ee23cb8f3a4b,SKU-0116,Pro Tank,Apparel,30.2,64.36,True,2022-10-27
+4adbfa87-952f-4149-a77f-356ad2327a75,SKU-0117,Signature Mug,Home & Living,34.97,90.79,True,2022-06-13
+78750dc1-9f4c-4f0e-8f6b-fcf74b8ac8a7,SKU-0118,Classic Jogger,Apparel,67.08,248.19,True,2022-12-09
+cdd47b24-9ce1-4ed4-bf34-043ec3bb437d,SKU-0119,Essential Tank,Apparel,20.03,60.88,True,2022-05-08
+bb03e859-5931-4bd4-97a4-c4b0851fac1c,SKU-0120,Signature Scarf,Accessories,22.91,76.85,False,2022-02-16
+7475ffc4-2c4e-441f-a415-605549584d13,SKU-0121,Signature Sneaker,Footwear,33.67,81.95,True,2022-05-03
+c387c90e-8c09-4a8c-87e8-db42f7236489,SKU-0122,Pro Hoodie,Apparel,41.03,88.83,True,2022-09-10
+221608b9-843e-445e-93c4-7805782e0ad2,SKU-0123,Everyday Serum,Beauty,12.85,32.72,True,2022-08-21
+92c9972f-7449-4993-aa3a-fdabc81d697d,SKU-0124,Premium Tray,Home & Living,46.61,208.64,True,2022-03-08
+d271b883-12ed-4dee-a3b3-d89d2e323cdb,SKU-0125,Premium Scarf,Accessories,31.35,112.14,True,2022-12-26
+5a0f8248-a6cb-4612-9927-7328248e79d3,SKU-0126,Everyday Boot,Footwear,53.75,226.28,True,2022-11-27
+1734fea0-7cec-4ae4-b305-21f9d7e5739c,SKU-0127,Premium Throw,Home & Living,9.27,39.68,True,2022-07-18
+431c2dc9-f989-4b5a-9740-eb0ec3a1ee6f,SKU-0128,Classic Boot,Footwear,9.53,37.14,True,2022-04-02
+dc995e2b-5151-416a-9ea7-676543ccf1b6,SKU-0129,Signature Frame,Home & Living,13.72,32.16,True,2022-03-20
+8299e865-ed7d-4bb4-916a-96122c312164,SKU-0130,Pro Boot,Footwear,54.23,140.74,True,2022-06-22
+477e0902-c7e1-49ea-9291-5b8f917743a4,SKU-0131,Essential Belt,Accessories,30.86,122.43,True,2022-11-04
+cc0c8d3d-cabc-4764-a932-c8c8bb60494b,SKU-0132,Limited Candle,Home & Living,24.49,93.85,True,2022-03-21
+ceb4230e-c9c3-4083-82dd-a88d65703093,SKU-0133,Classic Mist,Beauty,79.16,316.93,True,2022-03-28
+797218f6-dd88-4648-b38c-fe724161b02f,SKU-0134,Pro Balm,Beauty,31.16,96.78,True,2022-12-04
+88f139fb-d01a-490f-b022-91b639073d61,SKU-0135,Premium Mug,Home & Living,11.75,52.64,False,2022-02-18
+fc156293-637b-4aee-a924-d0105a938b8b,SKU-0136,Essential Sweater,Apparel,47.52,189.51,True,2022-07-17
+5d80c88c-09f4-4425-ad84-aa4f6077dd4e,SKU-0137,Pro Tank,Apparel,41.63,100.34,True,2022-06-14
+79253331-4386-4781-a7a7-acadada47e7b,SKU-0138,Signature Sandal,Footwear,28.55,89.1,True,2022-04-16
+b1268cc6-05c3-470a-a12e-68702e0e7314,SKU-0139,Premium Throw,Home & Living,36.67,88.72,True,2022-07-16
+3b73bf86-f535-4091-b437-f517e55780bb,SKU-0140,Pro Moisturizer,Beauty,67.01,266.96,True,2022-05-29
+d32f683b-c2eb-4d44-9e9e-2626c0387549,SKU-0141,Premium Throw,Home & Living,50.85,121.12,True,2022-04-10
+1cb34966-dbb5-4a49-bc81-476c07717ab3,SKU-0142,Luxe Throw,Home & Living,40.66,119.45,True,2022-01-28
+170482f2-4e6f-4dd2-b286-790fea8a3221,SKU-0143,Essential Watch,Accessories,41.79,99.74,True,2022-01-05
+7af1f8fb-d0da-4a1a-bbfa-19649d2a2abd,SKU-0144,Everyday Toner,Beauty,37.13,112.86,True,2022-10-16
+3ede41d0-a087-4e95-91f6-52e7cf2661ca,SKU-0145,Pro Wallet,Accessories,30.16,134.78,True,2022-12-10
+5717c609-1c8a-4c32-80ee-ec03c042e691,SKU-0146,Premium Jacket,Apparel,75.11,180.71,True,2022-04-10
+df52712c-ff60-4309-af44-76b277570a81,SKU-0147,Luxe Watch,Accessories,57.57,215.38,True,2022-12-26
+ccfdbc7e-cd78-408e-b168-a1ad74c9f2d7,SKU-0148,Signature Mug,Home & Living,42.4,182.48,True,2022-10-02
+03d33967-bfff-4a59-a3db-9245511b99db,SKU-0149,Essential Jogger,Apparel,51.59,224.97,True,2022-04-07
+704f3773-bb2e-4525-96c1-78e37cfa2a32,SKU-0150,Essential Serum,Beauty,16.4,36.58,True,2022-05-30

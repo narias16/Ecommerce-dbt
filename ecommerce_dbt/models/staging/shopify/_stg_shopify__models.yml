@@ -1,0 +1,77 @@
+models:
+  - name: stg_shopify__orders
+    description: The grain of this table is 1 unique order per row
+    columns:
+      - name: order_id
+        description: Primary key for the orders table
+        data_tests:
+          - unique
+          - not_null
+      - name: created_at
+        description: Timestamp of when the order was created
+        data_tests:
+         - not_null
+      - name: customer_id
+        description: Foreign key to the customers table
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify__customers')
+                field: customer_id
+      - name: order_revenue
+        description: Final amount of the order
+  - name: stg_shopify__order_items
+    columns: 
+      - name: order_item_id
+        description: Primary key for the order_items table
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: Foreign key to the orders table
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify__orders')
+                field: order_id
+      - name: product_id
+        description: Foreign key to the products table
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify__products')
+                field: product_id
+  - name: stg_shopify__returns
+    columns:
+      - name: return_id
+        description: Primary key for the retuns table
+        data_tests:
+          - unique
+          - not_null
+      - name: order_id
+        description: Foreign key for the orders table
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_shopify__orders')
+                field: order_id
+  - name: stg_shopify__products
+    description: The grain of this table is one product per row
+    columns:
+      - name: product_id
+        description: Primary key for the products table
+        data_tests: 
+          - unique
+          - not_null
+  - name: stg_shopify__customers
+    description: The grain of the able is one customer per row
+    columns: 
+      - name: customer_id
+        description: Primary key for the customers table
+        data_tests:
+          - unique
+          - not_null

@@ -1,0 +1,14 @@
+sources:
+  - name: ga4
+    database: ECOMMERCE_RAW
+    schema: GA4
+    description: "Raw Google Analytics 4 event data"
+    tables:
+      - name: ga4_events
+        description: "One row per GA4 event fired on the storefront"
+        columns: 
+          - name: event_id
+            description: Primary Key for GA4_EVENTS
+            data_tests:
+              - unique
+              - not_null

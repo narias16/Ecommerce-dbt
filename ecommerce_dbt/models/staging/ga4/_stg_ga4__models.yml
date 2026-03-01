@@ -1,0 +1,14 @@
+models:
+  - name: stg_ga4__events
+    description: The grain of this table is one unique event per row
+    columns:
+      - name: event_id
+        description: Primary key for the ga4_events table
+        data_tests:
+          - unique
+          - not_null
+      
+      - name: event_name
+        description: Name of the event that ocurred within the session
+        data_tests:
+          - not_null

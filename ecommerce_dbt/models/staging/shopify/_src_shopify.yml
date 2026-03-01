@@ -1,0 +1,10 @@
+sources:
+  - name: shopify
+    database: ECOMMERCE_RAW
+    schema: SHOPIFY
+    tables:
+        - name: orders
+        - name: order_items
+        - name: returns
+        - name: customers
+        - name: products
